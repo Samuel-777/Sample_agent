@@ -1,0 +1,8 @@
+# Environment variables
+.env
+
+# Common Python files to ignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/

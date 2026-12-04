@@ -1,0 +1,24 @@
+           USER QUERY
+                |
+                v
+        RESEARCH AGENT
+                |
+        +-------+-------+
+        |               |
+        v               v
+     Wikipedia       Save Tool
+        |
+        v
+   Research Results
+        |
+        v
+      GROQ LLM
+        |
+        v
+   PYDANTIC PARSER
+        |
+        v
+   ResearchResponse
+        |
+        v
+      JSON OUTPUT
